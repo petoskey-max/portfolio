@@ -1,0 +1,139 @@
+@import "../../app.scss";
+
+.services {
+  background: whitesmoke;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  .textContainer {
+    flex: 1;
+    align-self: flex-end;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    @include mobile{
+      align-self: center;
+      text-align: center;
+      flex-direction: column;
+    }
+
+    p{
+
+    font-weight: 200;
+    font-size: 20px;
+    text-align: right;
+    }
+
+    hr{
+      width: 500px;
+      border: none;
+      border-top: 0.5px solid grey;
+
+      @include mobile{
+        width: 300px;
+      }
+    }
+  }
+  .titleContainer {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @include mobile{
+      width: 100%;
+    }
+    .title {
+
+      display: flex;
+      align-items: center;
+      gap: 50px;
+
+      @include mobile{
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+      }
+      img {
+        width: 300px;
+        height: 100px;
+        border-radius: 50px;
+        object-fit: cover;
+      }
+
+      h1{
+        font-size: 76px;
+        font-weight: 100;
+
+        @include mobile{
+          font-size: 36px;
+        }
+      }
+      button{
+        width: 300px;
+        height: 100px;
+        border-radius: 50px;
+        border: none;
+        cursor: pointer;
+        background-color: black;
+        color: white;
+        font-size: 24px;
+
+
+        @include mobile {
+          font-size: 16px;
+          width: 150px;
+          height: 50px;
+        }
+      }
+    }
+  }
+  .listContainer {
+    flex: 2;
+    display: flex;
+    margin: auto;
+    max-width: 960px;
+
+    @include mobile{
+      flex-direction: column;
+      width: 100%;
+    }
+   
+    .box{
+      padding: 50px;
+      border: 0.5px solid grey;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+      @include mobile{
+        border: none;
+        align-items: center;
+        padding: 10px;
+        gap: 20px;
+      }
+
+      p{
+        @include mobile{
+          display: none;
+        }
+      }
+
+      button{
+        padding: 10px;
+        background-color: black;
+        color: white;
+        cursor: pointer;
+
+        @include mobile{
+          border-radius: 5px;
+          width: 50%;
+          padding: 5px;
+        }
+      }
+    }
+  }
+}
